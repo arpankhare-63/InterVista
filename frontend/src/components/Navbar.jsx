@@ -14,8 +14,8 @@ export default function Navbar() {
     <nav className={styles.nav}>
       <div className={styles.inner}>
         <Link to="/" className={styles.logo}>
-          <span className={styles.logoMark}>P</span>
-          <span className={styles.logoText}>PrepWise</span>
+          <span className={styles.logoMark}>Iv</span>
+          <span className={styles.logoText}>Intervista</span>
         </Link>
 
         <div className={styles.links}>

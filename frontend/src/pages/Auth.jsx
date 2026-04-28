@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useNavigate, Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import styles from './Auth.module.css'
 
@@ -39,8 +39,8 @@ export default function Auth() {
       <div className={styles.card}>
         {/* Logo */}
         <Link to="/" className={styles.logo}>
-          <span className={styles.logoMark}>P</span>
-          <span className={styles.logoText}>PrepWise</span>
+          <span className={styles.logoMark}>Iv</span>
+          <span className={styles.logoText}>Intervista</span>
         </Link>
 
         <p className={styles.tagline}>

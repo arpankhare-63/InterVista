@@ -10,7 +10,7 @@ const generateToken = (user) =>
     { expiresIn: '7d' }
   )
 
-const usePostgres = () => !!pool
+const usePostgres = () => false
 
 // ── POST /api/auth/signup ────────────────────────────────
 export async function signup(req, res) {

@@ -23,7 +23,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className={styles.hero}>
-        <div className={styles.heroTag}>AI-Powered Interview Coach</div>
+        <div className={styles.heroTag}>STAR Based Interview Buddy</div>
 
         <h1 className={styles.heroTitle}>
           Practice interviews<br />
@@ -94,7 +94,7 @@ export default function Home() {
       </section>
 
       <footer className={styles.footer}>
-        <p>© 2025 PrepWise · Built with ♥ and AI</p>
+        <p>© 2026 InterVista · Built with ♥ and AI</p>
       </footer>
     </main>
   )
